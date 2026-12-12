@@ -2,7 +2,7 @@
 
 **Isi pekerjaan:** Halaman publik: halaman depan, katalog, login (+ pondasi project)
 
-## File di paket ini
+## File baru di tahap ini
 
 - `app/Http/Controllers/AuthController.php`
 - `app/Http/Controllers/Controller.php`
@@ -33,7 +33,7 @@
 
 ## Catatan
 
-- Ekstrak paling pertama. Berisi juga bagian yang dipakai bersama: route, model, database, layout, config.
+- Tahap pertama estafet. Berisi juga bagian yang dipakai bersama: route, model, database, layout, config.
 - Setup: `composer install`, salin `.env.example` jadi `.env`, atur database, `php artisan key:generate`, `php artisan migrate --seed`, `php artisan storage:link`, `php artisan serve`.
-- Sebelum paket lain digabung, halaman yang belum ada (detail produk, keranjang, dashboard, pesanan) akan error. Itu wajar.
+- Sebelum paket lain ditambahkan, halaman yang belum ada (detail produk, keranjang, dashboard, pesanan) akan error. Itu wajar.
 - Yang dipegang untuk responsi: `PublicController` (home, catalog, calculator, faq), `AuthController`, view `home`, `catalog/*`, `auth/*`.
